@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Beauty Glow — интернет-магазин косметики</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Beauty Glow: уход за лицом, декоративная косметика, волосы, парфюмерия и средства для тела.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<a class="logo" href="#home" aria-label="Beauty Glow">
+<svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#b8893a" stroke-width="1.5"/><path d="M20 8c5 5 8 8 8 12a8 8 0 0 1-16 0c0-4 3-7 8-12z" fill="#f2b8c6"/><path d="M20 12l2 5 5 .5-4 3.5 1.2 5L20 23l-4.2 3 1.2-5-4-3.5 5-.5z" fill="#b8893a"/></svg>
+<span>Beauty <b>Glow</b></span></a>
+<button class="burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+<nav id="nav">
+<a href="#home">Главная</a><a href="#about">О магазине</a><a href="#catalog">Каталог</a><a href="#delivery">Доставка и оплата</a><a href="#contacts">Контакты</a>
+</nav>
+<button class="cartbtn" id="openCart">Корзина <span id="count">0</span></button>
+</header>
+
+<main>
+<section class="page" id="home">
+<div class="hero">
+<p class="slogan">Твоя красота — твоя уверенность!</p>
+<h1>Открой свою красоту вместе с Beauty Glow</h1>
+<p>Уход за кожей, макияж, волосы и ароматы в одном месте. Доставка по Бишкеку и всему Кыргызстану.</p>
+<a class="btn" href="#catalog">Перейти в каталог</a>
+</div>
+<h2>Популярные товары</h2>
+<div class="grid" id="popular"></div>
+<h2>Почему Beauty Glow</h2>
+<div class="adv">
+<div><b>Бережный состав</b><p>Подбираем средства для чувствительной и обычной кожи.</p></div>
+<div><b>Быстрая доставка</b><p>По Бишкеку за 1–2 дня, по стране за 3–5 дней.</p></div>
+<div><b>Честные цены</b><p>Все цены в сомах, без скрытых наценок.</p></div>
+<div><b>Подарки и скидки</b><p>Бонусы постоянным клиентам и акции для новых.</p></div>
+</div>
+</section>
+
+<section class="page" id="about">
+<h1>О магазине</h1>
+<div class="text">
+<h2>История</h2>
+<p>Beauty Glow начался как маленький студенческий проект: мы хотели, чтобы выбирать уход и косметику было просто и без переплат. Сегодня это онлайн-магазин, где собран базовый набор для ежедневного ухода и макияжа.</p>
+<h2>Миссия и цели</h2>
+<p>Помогать каждой девушке чувствовать себя уверенно. Наши цели: честные описания, доступные цены, удобный сервис и забота о клиенте после покупки.</p>
+<h2>Качество</h2>
+<p>Мы выбираем товары с понятным составом, проверяем сроки годности и храним косметику в подходящих условиях. Если товар не подошёл, его можно вернуть на условиях раздела «Доставка и оплата».</p>
+<p class="note">Это учебный демонстрационный проект: товары и компания вымышлены.</p>
+</div>
+</section>
+
+<section class="page" id="catalog">
+<h1>Каталог товаров</h1>
+<div class="tools"><input type="search" id="search" placeholder="Поиск по названию или описанию" aria-label="Поиск"><div id="filters" class="tabs"></div></div>
+<div class="grid" id="products"></div>
+</section>
+
+<section class="page" id="delivery">
+<h1>Доставка и оплата</h1>
+<div class="text">
+<h2>Доставка</h2>
+<p>Бишкек — курьером за 1–2 дня, 150 KGS (бесплатно от 3000 KGS). По Кыргызстану — службой доставки за 3–5 дней, от 250 KGS.</p>
+<h2>Оплата</h2>
+<p>Наличными курьеру, банковской картой онлайн, переводом через мобильный банк.</p>
+<h2>Возврат</h2>
+<p>Нераспечатанный товар в оригинальной упаковке можно вернуть в течение 14 дней. Если пришёл бракованный товар, заменим его или вернём деньги.</p>
+</div>
+</section>
+
+<section class="page" id="contacts">
+<h1>Контакты</h1>
+<div class="two">
+<div class="text">
+<p><b>Адрес:</b> г. Бишкек, ул. Примерная, 1 (демо)</p>
+<p><b>Телефон:</b> +996 700 00 00 00 (демо)</p>
+<p><b>Email:</b> hello@beautyglow.example</p>
+<p><b>Часы работы:</b> ежедневно 10:00–20:00</p>
+<p class="soc"><a href="#contacts">Instagram</a> <a href="#contacts">Telegram</a> <a href="#contacts">TikTok</a></p>
+</div>
+<form id="contact" class="form">
+<label>Имя<input required name="n"></label>
+<label>Email<input required type="email" name="e"></label>
+<label>Сообщение<textarea required rows="4" name="m"></textarea></label>
+<button class="btn">Отправить</button>
+<p class="ok" id="contactOk" hidden>Спасибо! Мы ответим в ближайшее время (демо).</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer><p>© Beauty Glow, учебный проект. Твоя красота — твоя уверенность!</p></footer>
+
+<div class="shade" id="shade" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Корзина" hidden>
+<div class="dh"><h2>Корзина</h2><button id="closeCart" aria-label="Закрыть">✕</button></div>
+<div id="items"></div>
+<div class="total">Итого: <b id="total">0 KGS</b></div>
+<button class="btn" id="checkout">Оформить заказ</button>
+<form id="order" class="form" hidden>
+<label>Имя<input required name="n"></label>
+<label>Телефон<input required name="p" type="tel"></label>
+<label>Адрес доставки<input required name="a"></label>
+<button class="btn">Подтвердить заказ</button>
+</form>
+<p class="ok" id="orderOk" hidden></p>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
